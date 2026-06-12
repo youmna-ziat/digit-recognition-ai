@@ -1,0 +1,5 @@
+env_emotions/
+venv/
+__pycache__/
+*.pyc
+*.h5
